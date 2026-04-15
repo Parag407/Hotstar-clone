@@ -13,8 +13,8 @@ This project is a clone of the Hotstar landing page, built using HTML, CSS, and 
 
 ## How to Run
 
-1. Clone the repository: `https://github.com/Aafil-Shaikh/Hotstar-Clone.git`
-2. Navigate to the project directory: `cd Hotstar-Clone`
+1. Clone the repository: `https://github.com/Parag407/Hotstar-clone.git`
+2. Navigate to the project directory: `cd Hotstar-clone`
 3. Open the `index.html` file in your preferred web browser.
 
 ## Contributing
